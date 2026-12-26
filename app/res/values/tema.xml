@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <color name="fundo">#001E24</color><color name="azul">#004B57</color>
+  <style name="Painel" parent="android:Theme.Material.NoActionBar">
+    <item name="android:windowBackground">@color/fundo</item>
+    <item name="android:windowSplashScreenBackground">@color/fundo</item>
+    <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+  </style>
+</resources>

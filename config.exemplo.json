@@ -1,0 +1,9 @@
+{
+  "nome": "Painel do tablet",
+  "porta": 4817,
+  "projetos": [
+    {"nome": "Loja", "prod": {"url": "https://example.com/", "container": "loja-web"}, "hml": {"url": "https://example.org/", "container": "loja-web-homolog"}},
+    {"nome": "API de pedidos", "prod": {"url": "https://example.net/"}}
+  ],
+  "ssh": null
+}

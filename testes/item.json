@@ -1,0 +1,24 @@
+{
+ "number": 1,
+ "owner": {"kind": "bot", "name": "Assistente"},
+ "title": "Relatório de vendas do mês",
+ "description": null,
+ "status": "needs_you",
+ "chat": {"id": "conversa-1", "kind": "home", "title": "Home"},
+ "question": {
+  "eventId": "e10",
+  "text": "O relatório está pronto, com os totais conferidos. Hoje você precisa pedir o envio toda semana.\n\nQuer que ele seja enviado sozinho às segundas?\n   - Sim, enviar sozinho (recommended)\n   - Não, eu peço quando quiser",
+  "gist": "O relatório está pronto, com os totais conferidos. Hoje você precisa pedir o envio toda semana.",
+  "decisions": [
+   {
+    "question": "Quer que ele seja enviado sozinho às segundas?",
+    "replies": [
+     {"label": "Sim, enviar sozinho", "recommended": true},
+     {"label": "Não, eu peço quando quiser", "recommended": false}
+    ]
+   }
+  ]
+ },
+ "snoozedUntil": null,
+ "updatedAt": 1798297405161
+}

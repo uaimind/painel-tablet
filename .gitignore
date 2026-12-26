@@ -1,0 +1,5 @@
+app/saida/
+config.json
+*.p12
+*.crt
+*.apk

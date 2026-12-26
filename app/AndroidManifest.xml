@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="painel.tablet">
+  <uses-permission android:name="android.permission.INTERNET" />
+  <application android:label="@string/nome" android:icon="@mipmap/icone" android:theme="@style/Painel" android:allowBackup="false" android:fullBackupContent="false"
+      android:dataExtractionRules="@xml/sem_copia" android:networkSecurityConfig="@xml/rede" android:hasFragileUserData="false">
+    <meta-data android:name="android.webkit.WebView.MetricsOptOut" android:value="true" />
+    <activity android:name=".Painel" android:exported="true" android:launchMode="singleTask" android:screenOrientation="sensorLandscape"
+        android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode">
+      <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+    </activity>
+    <!-- DUMP só o adb e o sistema têm: outro app do tablet não consegue parear -->
+    <receiver android:name=".Parear" android:exported="true" android:permission="android.permission.DUMP" />
+  </application>
+</manifest>
